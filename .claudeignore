@@ -1,0 +1,113 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# ML / AI
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.arrow
+runs/
+mlruns/
+wandb/
+lightning_logs/
+checkpoints/
+artifacts/
+.neptune/
+data/raw/
+data/processed/
+data/cache/
+datasets/
+
+# Notebooks (outputs only — keep .ipynb but strip noise)
+.ipynb_checkpoints/
+
+# DevOps / Infra
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+.terragrunt-cache/
+.helm/
+charts/*/charts/
+**/Chart.lock
+kubeconfig
+*.kubeconfig
+*.pem
+*.key
+*.crt
+*.p12
+
+# Docker
+.dockerignore
+
+# Node (frontend tooling)
+node_modules/
+.next/
+.nuxt/
+dist/
+.cache/
+*.lock
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Git
+.git/
+
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+secrets/
+*.secret
+credentials/
+
+# Generated / binary
+*.bin
+*.so
+*.dylib
+*.dll
+*.sqlite
+*.db
+*.sqlite3
+logs/
+tmp/
+temp/
+.tmp/
